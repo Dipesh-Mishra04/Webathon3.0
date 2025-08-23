@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+html, body {
+  background: #0b0b0f;
+  color: #eaeaf0;
+  scroll-behavior: auto; /* Locomotive handle karega */
+}
+
+/* Reveal helper (Locomotive data-scroll-class) */
+.reveal-init { opacity: 0; transform: translateY(40px); }
+.reveal-in   { opacity: 1; transform: translateY(0); transition: all .9s cubic-bezier(.2,.65,.3,1); }
+
+/* Page loader overlay */
+.loader-overlay {
+  position: fixed; inset: 0;
+  background: radial-gradient(1200px 800px at 50% 50%, #111324 0%, #0b0b0f 60%);
+  z-index: 9999;
+  display: grid; place-items: center;
+}
+
+/* Subtle grid backdrop for style */
+.bg-grid {
+  background-image:
+     linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+     linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 32px 32px, 32px 32px;
+  background-position: -1px -1px, -1px -1px;
+}
